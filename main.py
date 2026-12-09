@@ -11,7 +11,7 @@ what a cat actually values, and the human comes up short on all three.
 STARS = "One star"
 VERDICT = (
     "he traded a warm lap, a full bowl, and a perfectly good box "
-    "for a job that keeps him gone all day and still can't afford "
+    "for a job that keeps him out all day and still can't afford "
     "the good tuna."
 )
 CAP = 199
